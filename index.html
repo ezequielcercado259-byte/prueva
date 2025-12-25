@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tienda Tech — Moderno y fácil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Tienda <span>Tech</span></h1>
+      <nav>
+        <a href="#products">Productos</a>
+        <a href="#about">Nosotros</a>
+      </nav>
+      <div class="cart">
+        🛒 <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>La mejor selección de gadgets y accesorios</h2>
+        <p>Productos tecnológicos, reseñas honestas y ofertas especiales. Diseño limpio y experiencia interactiva.</p>
+        <a class="btn" href="#products">Ver Productos</a>
+      </div>
+    </section>
+
+    <section id="products" class="container products">
+      <h3>Nuestros destacados</h3>
+      <div class="grid">
+        <article class="card" data-name="Auriculares inalámbricos" data-price="59">
+          <img src="images/product1.svg" alt="Auriculares">
+          <h4>Auriculares inalámbricos</h4>
+          <p class="price">€59</p>
+          <div class="actions">
+            <button class="btn view">Ver</button>
+            <button class="btn add">Añadir</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="Smartwatch" data-price="129">
+          <img src="images/product2.svg" alt="Smartwatch">
+          <h4>Smartwatch</h4>
+          <p class="price">€129</p>
+          <div class="actions">
+            <button class="btn view">Ver</button>
+            <button class="btn add">Añadir</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="Cámara 4K" data-price="299">
+          <img src="images/product3.svg" alt="Cámara">
+          <h4>Cámara 4K</h4>
+          <p class="price">€299</p>
+          <div class="actions">
+            <button class="btn view">Ver</button>
+            <button class="btn add">Añadir</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>Sobre nosotros</h3>
+      <p>Somos una tienda dedicada a ofrecer productos tecnológicos de calidad con una experiencia de compra sencilla y visual. Disfruta de animaciones sutiles y una interfaz clara.</p>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close">✕</button>
+      <img id="modal-img" src="" alt="">
+      <h4 id="modal-name"></h4>
+      <p id="modal-price"></p>
+      <p id="modal-desc">Descripción breve del producto y características principales.</p>
+      <div class="modal-actions">
+        <button class="btn add">Añadir al carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Tienda Tech — Demo</small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
